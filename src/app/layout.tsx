@@ -1,4 +1,5 @@
 import React from 'react';
+import { SpeedInsights } from '@vercel/speed-insights/next';
 import './globals.css';
 
 export const metadata = {
@@ -20,6 +21,7 @@ export default function RootLayout({
       </head>
       <body className="font-sans antialiased">
         {children}
+        <SpeedInsights />
       </body>
     </html>
   );
